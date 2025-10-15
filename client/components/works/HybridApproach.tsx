@@ -28,7 +28,8 @@ export function HybridApproach({ hybridApproach }: HybridApproachProps) {
       <header>
         <h2 className="text-lg font-semibold">{hybridApproach.title}</h2>
         <p className="text-sm text-muted-foreground">
-          Mantemos os fluxos existentes no Asana enquanto desenvolvemos o módulo proprietário de gestão de projetos totalmente integrado.
+          Mantemos os fluxos existentes no Asana enquanto desenvolvemos o módulo
+          proprietário de gestão de projetos totalmente integrado.
         </p>
       </header>
       <Card className="p-5">
@@ -43,8 +44,12 @@ export function HybridApproach({ hybridApproach }: HybridApproachProps) {
                   </span>
                   <Badge className={token.className}>{token.label}</Badge>
                 </div>
-                <h3 className="text-base font-semibold leading-tight">{step.name}</h3>
-                <p className="text-sm text-muted-foreground">{step.description}</p>
+                <h3 className="text-base font-semibold leading-tight">
+                  {step.name}
+                </h3>
+                <p className="text-sm text-muted-foreground">
+                  {step.description}
+                </p>
                 {index < hybridApproach.steps.length - 1 ? (
                   <div className="mt-auto flex items-center gap-1 text-xs text-muted-foreground">
                     Preparar fase seguinte

@@ -16,9 +16,12 @@ export function ScheduleSnapshot({ gantt }: ScheduleSnapshotProps) {
   return (
     <Card className="p-6">
       <header className="mb-4">
-        <h3 className="text-base font-semibold leading-tight">Cronograma dinâmico</h3>
+        <h3 className="text-base font-semibold leading-tight">
+          Cronograma dinâmico
+        </h3>
         <p className="text-sm text-muted-foreground">
-          Simulações “what-if” e reprogramações rápidas quando procurement ou fornecedores sofrem alterações.
+          Simulações “what-if” e reprogramações rápidas quando procurement ou
+          fornecedores sofrem alterações.
         </p>
       </header>
       <div className="space-y-4">

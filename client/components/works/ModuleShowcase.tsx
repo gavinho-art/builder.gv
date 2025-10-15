@@ -12,14 +12,17 @@ export function ModuleShowcase({ modules }: ModuleShowcaseProps) {
       <header>
         <h2 className="text-lg font-semibold">Ecossistema Operacional</h2>
         <p className="text-sm text-muted-foreground">
-          Os módulos trabalham em conjunto, partilhando dados através do Agente Integrador e garantindo visão ponta-a-ponta.
+          Os módulos trabalham em conjunto, partilhando dados através do Agente
+          Integrador e garantindo visão ponta-a-ponta.
         </p>
       </header>
       <div className="grid gap-4 lg:grid-cols-2 xl:grid-cols-3">
         {modules.map((module) => (
           <Card key={module.name} className="flex h-full flex-col gap-4 p-5">
             <div>
-              <h3 className="text-base font-semibold leading-tight">{module.name}</h3>
+              <h3 className="text-base font-semibold leading-tight">
+                {module.name}
+              </h3>
               <p className="mt-1 text-sm text-muted-foreground">
                 {module.description}
               </p>

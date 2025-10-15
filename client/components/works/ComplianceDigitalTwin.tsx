@@ -26,20 +26,27 @@ export function ComplianceDigitalTwin({
     <section className="grid gap-4 lg:grid-cols-3">
       <Card className="flex flex-col gap-3 p-6">
         <header>
-          <h3 className="text-base font-semibold leading-tight">Conformidade e legislação</h3>
+          <h3 className="text-base font-semibold leading-tight">
+            Conformidade e legislação
+          </h3>
           <p className="text-sm text-muted-foreground">
-            O Agente ADT opera sobre base jurídica portuguesa carregada internamente, garantindo conformidade sem recorrer à internet.
+            O Agente ADT opera sobre base jurídica portuguesa carregada
+            internamente, garantindo conformidade sem recorrer à internet.
           </p>
         </header>
         <div className="flex flex-wrap gap-2">
           {compliance.focus.map((item, index) => (
-            <Badge key={item} className={`${focusPalette[index % focusPalette.length]} text-xs`}>
+            <Badge
+              key={item}
+              className={`${focusPalette[index % focusPalette.length]} text-xs`}
+            >
               {item}
             </Badge>
           ))}
         </div>
         <div className="text-sm text-muted-foreground">
-          <strong className="text-foreground">Responsável:</strong> {compliance.owner}
+          <strong className="text-foreground">Responsável:</strong>{" "}
+          {compliance.owner}
         </div>
         <p className="text-sm text-muted-foreground">{compliance.notes}</p>
         <Link
@@ -52,9 +59,12 @@ export function ComplianceDigitalTwin({
 
       <Card className="flex flex-col gap-3 p-6">
         <header>
-          <h3 className="text-base font-semibold leading-tight">Digital Twin e visualização</h3>
+          <h3 className="text-base font-semibold leading-tight">
+            Digital Twin e visualização
+          </h3>
           <p className="text-sm text-muted-foreground">
-            O D5 Render é o motor oficial, com sincronização contínua dos modelos BIM e disponibilização em VR, 4K e 16K.
+            O D5 Render é o motor oficial, com sincronização contínua dos
+            modelos BIM e disponibilização em VR, 4K e 16K.
           </p>
         </header>
         <ul className="space-y-2 text-sm text-muted-foreground">
@@ -66,7 +76,8 @@ export function ComplianceDigitalTwin({
           ))}
         </ul>
         <div className="text-sm text-muted-foreground">
-          <strong className="text-foreground">Sincroniza com:</strong> {digitalTwin.sync.join(", ")}
+          <strong className="text-foreground">Sincroniza com:</strong>{" "}
+          {digitalTwin.sync.join(", ")}
         </div>
         <p className="text-sm text-muted-foreground">{digitalTwin.notes}</p>
         <Link
@@ -79,14 +90,20 @@ export function ComplianceDigitalTwin({
 
       <Card className="flex flex-col gap-3 p-6">
         <header>
-          <h3 className="text-base font-semibold leading-tight">Snagging & não conformidades</h3>
+          <h3 className="text-base font-semibold leading-tight">
+            Snagging & não conformidades
+          </h3>
           <p className="text-sm text-muted-foreground">
-            Registos capturados via Teams/OneDrive e tratados pelo Agente de Obra para gerar relatórios automáticos.
+            Registos capturados via Teams/OneDrive e tratados pelo Agente de
+            Obra para gerar relatórios automáticos.
           </p>
         </header>
         <ul className="space-y-3 text-sm text-muted-foreground">
           {snagging.slice(0, 4).map((item) => (
-            <li key={item.id} className="rounded-md border border-border/60 p-3">
+            <li
+              key={item.id}
+              className="rounded-md border border-border/60 p-3"
+            >
               <div className="flex items-center justify-between text-xs uppercase tracking-wide text-muted-foreground">
                 <span>{item.id}</span>
                 <span>{item.prazo}</span>

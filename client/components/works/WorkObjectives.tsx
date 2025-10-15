@@ -21,13 +21,17 @@ export function WorkObjectives({ vision, objectives }: WorkObjectivesProps) {
         <span className="text-xs font-medium uppercase tracking-widest text-muted-foreground">
           Visão estratégica
         </span>
-        <h2 className="text-xl font-semibold leading-tight">{vision.headline}</h2>
+        <h2 className="text-xl font-semibold leading-tight">
+          {vision.headline}
+        </h2>
         <p className="text-sm text-muted-foreground">{vision.statement}</p>
       </Card>
       <div className="grid gap-3 sm:grid-cols-2">
         {objectives.map((objective, index) => (
           <Card key={objective.title} className="p-5">
-            <Badge className={`mb-3 text-xs font-medium ${palette[index % palette.length]}`}>
+            <Badge
+              className={`mb-3 text-xs font-medium ${palette[index % palette.length]}`}
+            >
               Objetivo {index + 1}
             </Badge>
             <h3 className="text-base font-semibold">{objective.title}</h3>

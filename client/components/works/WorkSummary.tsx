@@ -27,10 +27,14 @@ const riskVariant: Record<string, { label: string; className: string }> = {
 
 function formatVariance(value: number) {
   const formatted = euroFormatter.format(Math.abs(value));
-  if (value === 0) return { formatted: formatted, tone: "text-muted-foreground", prefix: "±" };
+  if (value === 0)
+    return { formatted: formatted, tone: "text-muted-foreground", prefix: "±" };
   return {
     formatted,
-    tone: value > 0 ? "text-emerald-600 dark:text-emerald-400" : "text-rose-600 dark:text-rose-400",
+    tone:
+      value > 0
+        ? "text-emerald-600 dark:text-emerald-400"
+        : "text-rose-600 dark:text-rose-400",
     prefix: value > 0 ? "+" : "-",
   };
 }
@@ -51,7 +55,9 @@ export function WorkSummary({ summary }: WorkSummaryProps) {
             <p className="text-xs font-medium uppercase tracking-widest text-muted-foreground">
               Projeto
             </p>
-            <h2 className="text-2xl font-semibold leading-tight">{summary.project}</h2>
+            <h2 className="text-2xl font-semibold leading-tight">
+              {summary.project}
+            </h2>
             <div className="mt-1 flex items-center gap-2 text-sm text-muted-foreground">
               <MapPin className="size-4" />
               <span>{summary.location}</span>
@@ -71,7 +77,9 @@ export function WorkSummary({ summary }: WorkSummaryProps) {
               Avanço global
             </p>
             <div className="mt-2 space-y-2">
-              <div className="text-2xl font-semibold">{summary.completion}%</div>
+              <div className="text-2xl font-semibold">
+                {summary.completion}%
+              </div>
               <Progress value={summary.completion} />
               <p className="text-xs text-muted-foreground">
                 Sincronizado com cronograma, procurement e reporting.
@@ -96,10 +104,16 @@ export function WorkSummary({ summary }: WorkSummaryProps) {
             </p>
             <div className="mt-2 text-sm text-muted-foreground">
               <div>
-                Previsto: <span className="font-medium text-foreground">{euroFormatter.format(summary.budget.planned)}</span>
+                Previsto:{" "}
+                <span className="font-medium text-foreground">
+                  {euroFormatter.format(summary.budget.planned)}
+                </span>
               </div>
               <div>
-                Real: <span className="font-medium text-foreground">{euroFormatter.format(summary.budget.actual)}</span>
+                Real:{" "}
+                <span className="font-medium text-foreground">
+                  {euroFormatter.format(summary.budget.actual)}
+                </span>
               </div>
               <div className={`mt-1 font-medium ${variance.tone}`}>
                 {variance.prefix}

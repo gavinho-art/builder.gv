@@ -601,7 +601,10 @@
         }
       ],
       "escalation": [
-        { "label": "Fallback humano", "contact": "Miguel Duarte – miguel@gavinho.pt" },
+        {
+          "label": "Fallback humano",
+          "contact": "Miguel Duarte – miguel@gavinho.pt"
+        },
         { "label": "Suporte D5", "contact": "support@d5render.com" }
       ]
     },
@@ -643,17 +646,29 @@
         {
           "tier": "Direção",
           "responseTime": "< 15 min",
-          "deliverables": ["Relatórios executivos", "Resumo financeiro", "Alertas críticos"]
+          "deliverables": [
+            "Relatórios executivos",
+            "Resumo financeiro",
+            "Alertas críticos"
+          ]
         },
         {
           "tier": "Cliente Primário",
           "responseTime": "< 30 min",
-          "deliverables": ["Portal em tempo real", "VR on demand", "Agenda personalizada"]
+          "deliverables": [
+            "Portal em tempo real",
+            "VR on demand",
+            "Agenda personalizada"
+          ]
         },
         {
           "tier": "Família & Stakeholders",
           "responseTime": "< 2 h",
-          "deliverables": ["Highlights semanais", "Acesso controlado", "FAQs dedicadas"]
+          "deliverables": [
+            "Highlights semanais",
+            "Acesso controlado",
+            "FAQs dedicadas"
+          ]
         }
       ],
       "sentiment": { "label": "NPS projetado", "score": 9.6, "trend": "+0.2" },
@@ -683,9 +698,17 @@
         }
       ],
       "metrics": [
-        { "label": "Tempo médio de resposta", "value": "11 min", "trend": "-4 min" },
+        {
+          "label": "Tempo médio de resposta",
+          "value": "11 min",
+          "trend": "-4 min"
+        },
         { "label": "Reuniões agendadas", "value": "6/semana", "trend": "+1" },
-        { "label": "Documentos partilhados", "value": "24/mês", "trend": "estável" }
+        {
+          "label": "Documentos partilhados",
+          "value": "24/mês",
+          "trend": "estável"
+        }
       ]
     }
   },

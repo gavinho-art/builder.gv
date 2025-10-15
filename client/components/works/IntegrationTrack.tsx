@@ -39,7 +39,9 @@ export function IntegrationTrack({ integrations }: IntegrationTrackProps) {
       <header>
         <h2 className="text-lg font-semibold">Integrações Orquestradas</h2>
         <p className="text-sm text-muted-foreground">
-          O Agente Integrador mantém sincronização contínua entre sistemas críticos, garantindo dados fiáveis sem dependência de consultas externas.
+          O Agente Integrador mantém sincronização contínua entre sistemas
+          críticos, garantindo dados fiáveis sem dependência de consultas
+          externas.
         </p>
       </header>
       <Card className="p-0">
@@ -54,16 +56,21 @@ export function IntegrationTrack({ integrations }: IntegrationTrackProps) {
           </TableHeader>
           <TableBody>
             {integrations.map((integration) => {
-              const token = statusPalette[integration.status] ?? statusPalette.planeado;
+              const token =
+                statusPalette[integration.status] ?? statusPalette.planeado;
               return (
                 <TableRow key={integration.name}>
-                  <TableCell className="font-medium">{integration.name}</TableCell>
+                  <TableCell className="font-medium">
+                    {integration.name}
+                  </TableCell>
                   <TableCell>{integration.scope}</TableCell>
                   <TableCell className="text-sm text-muted-foreground">
                     {integration.owner}
                   </TableCell>
                   <TableCell>
-                    <Badge className={`text-xs ${token.variant}`}>{token.label}</Badge>
+                    <Badge className={`text-xs ${token.variant}`}>
+                      {token.label}
+                    </Badge>
                   </TableCell>
                 </TableRow>
               );
