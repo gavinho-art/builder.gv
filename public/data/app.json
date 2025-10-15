@@ -119,7 +119,7 @@
     "items": [
       {
         "id": "1",
-        "name": "Sofá Milano",
+        "name": "Sof�� Milano",
         "type": "Mobiliário",
         "fornecedor": "Artefacto",
         "price": 4800,
@@ -157,6 +157,159 @@
     { "id": "m3", "name": "Cozinha Warm", "items": 15 }
   ],
   "works": {
+    "summary": {
+      "project": "Casa Cascais 2025",
+      "location": "Cascais, Portugal",
+      "stage": "Execução - Instalações técnicas",
+      "completion": 58,
+      "leadAgent": "Agente de Obra",
+      "nextMilestone": "Clash detection & revisão técnica 18/10",
+      "budget": { "planned": 1250000, "actual": 1185000, "variance": -65000 },
+      "timeline": { "start": "2025-04-01", "handover": "2025-12-15" },
+      "riskLevel": "Controlado"
+    },
+    "vision": {
+      "headline": "Ecossistema digital proprietário integrando obra, procurement e experiência premium",
+      "statement": "Todos os dados de projecto vivem num núcleo único acompanhado por agentes de IA nacionais garantindo conformidade e eficiência."
+    },
+    "objectives": [
+      {
+        "title": "Centralizar informação crítica",
+        "description": "Desenhos, memórias, procurement e registos de obra sincronizados em tempo real."
+      },
+      {
+        "title": "Garantir conformidade técnica",
+        "description": "Base legal portuguesa carregada localmente (RJUE, RGEU, RGIE, Acessibilidades) alimenta o Agente ADT sem consultas externas."
+      },
+      {
+        "title": "Automatizar processos",
+        "description": "POs, relatórios e alertas gerados automaticamente, reduzindo trabalho manual da equipa."
+      },
+      {
+        "title": "Elevar experiência do cliente",
+        "description": "Portal membership com VR/AR, concierge digital e relatórios transparentes."
+      }
+    ],
+    "modules": [
+      {
+        "name": "Gestão Criativa & Técnica",
+        "description": "Biblioteca FF&E, moodboards e revisão de desenhos com IA.",
+        "capabilities": [
+          "Biblioteca de produtos integrada com Archicad/Revit e exportação IFC/CSV",
+          "Moodboards, renders e assets organizados com D5 Render",
+          "Memórias descritivas e conceptuais com templates inteligentes",
+          "Comparação de versões de plantas e clash detection automático"
+        ]
+      },
+      {
+        "name": "Procurement & Orçamentação",
+        "description": "Gestão avançada de fornecedores, POs e cash-flow.",
+        "capabilities": [
+          "Rating de fornecedores com histórico e certificações",
+          "Geração automática de purchase orders a partir de especificações aprovadas",
+          "Tracking de encomendas e alertas de lead time",
+          "Dashboard orçamento vs. custo real com previsão de cash-flow"
+        ]
+      },
+      {
+        "name": "Gestão de Obra",
+        "description": "Cronogramas dinâmicos e relatórios inteligentes.",
+        "capabilities": [
+          "Gantt sincronizado com procurement e logística",
+          "Registo diário com fotos e texto via Teams/OneDrive organizado por IA",
+          "Snagging com fotos, prazos e responsáveis",
+          "Integrações com Procore, BIM 360 e PlanGrid quando necessário"
+        ]
+      },
+      {
+        "name": "Experiência Cliente Premium",
+        "description": "Portal exclusivo, concierge e visualização imersiva.",
+        "capabilities": [
+          "Portal membership com status em tempo real",
+          "Visualização VR/AR com D5 Render (VR, 4K, 16K)",
+          "Concierge digital para dúvidas, reuniões e documentação",
+          "Comunicações automatizadas com linguagem premium"
+        ]
+      },
+      {
+        "name": "Reporting & Inteligência",
+        "description": "Dashboards, relatórios e previsões proativas.",
+        "capabilities": [
+          "Dashboards interativos por fase e responsável",
+          "Relatórios automáticos semanais/mensais para equipa e cliente",
+          "Modelos preditivos de atrasos, fornecedores críticos e cash-flow",
+          "Sumarização e atas automáticas de reuniões"
+        ]
+      }
+    ],
+    "hybridApproach": {
+      "title": "Transição Híbrida com Asana",
+      "steps": [
+        {
+          "name": "Integração Inicial",
+          "description": "Sincronização de tarefas, marcos e notificações com o Asana para manter fluxos atuais.",
+          "status": "em_producao"
+        },
+        {
+          "name": "Módulo Interno",
+          "description": "Desenvolvimento de gestão de tarefas própria com múltiplos responsáveis, timesheets e ligação ao orçamento.",
+          "status": "planeado"
+        },
+        {
+          "name": "Transição Gradual",
+          "description": "Migração progressiva para o módulo interno reduzindo dependência de terceiros.",
+          "status": "planeado"
+        }
+      ]
+    },
+    "integrations": [
+      {
+        "name": "Archicad",
+        "scope": "BIM – exportação/importação IFC e sincronização de modelos",
+        "status": "em análise",
+        "owner": "Agente Integrador"
+      },
+      {
+        "name": "D5 Render",
+        "scope": "Visualização em tempo real, VR e exportação 16K/4K",
+        "status": "ativo",
+        "owner": "Equipa Criativa"
+      },
+      {
+        "name": "Asana",
+        "scope": "Sincronização de tarefas e notificações no curto prazo",
+        "status": "ativo",
+        "owner": "PMO"
+      },
+      {
+        "name": "Microsoft Teams & OneDrive",
+        "scope": "Recepção de fotos, notas e documentação diária de obra",
+        "status": "ativo",
+        "owner": "Agente de Obra"
+      },
+      {
+        "name": "Bots WhatsApp",
+        "scope": "Captura de notas e instruções da Directora Criativa",
+        "status": "planeado",
+        "owner": "Agente Integrador"
+      }
+    ],
+    "compliance": {
+      "owner": "Agente ADT",
+      "focus": ["RJUE", "RGEU", "RGIE", "Acessibilidades", "Normas municipais"],
+      "notes": "Toda a legislação é carregada em base privada interna. Nada é consultado na internet, garantindo sigilo e rapidez."
+    },
+    "digitalTwin": {
+      "platform": "D5 Render",
+      "capabilities": [
+        "Renderização em tempo real com path tracing e global illumination",
+        "Exportação de imagens 16K e vídeos 4K",
+        "Percursos de câmara personalizados",
+        "Exploração VR com HTC Vive, Oculus Rift e similares"
+      ],
+      "sync": ["Archicad", "3ds Max", "Blender"],
+      "notes": "O modelo atualizado alimenta moodboards, portal do cliente e relatórios de progresso."
+    },
     "gantt": [
       { "name": "Demolição", "start": 0, "end": 15 },
       { "name": "Estruturas", "start": 15, "end": 45 },
@@ -220,9 +373,27 @@
     {
       "label": "Risco de atraso – iluminação",
       "risk": "médio",
-      "confidence": 0.76
+      "confidence": 0.76,
+      "impact": "Pode atrasar instalação elétrica em 6 dias e impactar acabamentos.",
+      "recommendation": "Acionar fornecedor Flos, propor alternativa local e replaneamento no Gantt.",
+      "horizon": "14 dias"
     },
-    { "label": "Overrun – carpintaria", "risk": "alto", "confidence": 0.64 }
+    {
+      "label": "Overrun – carpintaria",
+      "risk": "alto",
+      "confidence": 0.64,
+      "impact": "Sobrecusto estimado de €18k em carpintaria fina.",
+      "recommendation": "Negociar com fornecedor secundário e rever especificações com ADT.",
+      "horizon": "30 dias"
+    },
+    {
+      "label": "Satisfação cliente",
+      "risk": "baixo",
+      "confidence": 0.82,
+      "impact": "NPS projetado 9.6 com concierge ativo e sessões VR semanais.",
+      "recommendation": "Manter cadência de comunicações premium e visitas virtuais.",
+      "horizon": "45 dias"
+    }
   ],
   "meetings": {
     "actions": [
@@ -317,5 +488,335 @@
       "status": "em operação",
       "last_action": "Gerou novo moodboard"
     }
-  ]
+  ],
+  "reports": [
+    {
+      "id": "rel-diario-obra",
+      "title": "Relatório Diário – Obra",
+      "type": "Operacional",
+      "cadence": "Diário 18h",
+      "recipients": ["Equipa de Obra", "Direção Técnica"],
+      "generatedAt": "2025-10-11T18:05:00Z",
+      "nextRun": "2025-10-12T18:00:00Z",
+      "status": "agendado",
+      "owner": "Agente de Obra"
+    },
+    {
+      "id": "rel-semanal-procurement",
+      "title": "Relatório Semanal – Procurement",
+      "type": "Executivo",
+      "cadence": "Semanal às sextas",
+      "recipients": ["Direção", "Equipa Procurement"],
+      "generatedAt": "2025-10-10T17:00:00Z",
+      "nextRun": "2025-10-17T17:00:00Z",
+      "status": "enviado",
+      "owner": "Agente Procurement"
+    },
+    {
+      "id": "rel-mensal-cliente",
+      "title": "Relatório Mensal – Cliente",
+      "type": "Cliente",
+      "cadence": "Mensal dia 3",
+      "recipients": ["Cliente Gavinho", "Concierge"],
+      "generatedAt": "2025-10-03T09:30:00Z",
+      "nextRun": "2025-11-03T09:30:00Z",
+      "status": "agendado",
+      "owner": "Concierge Digital"
+    },
+    {
+      "id": "rel-direcao-tech",
+      "title": "Resumo Direção Técnica",
+      "type": "Direção",
+      "cadence": "Quinzenal",
+      "recipients": ["Arquiteto Diretor Técnico"],
+      "generatedAt": "2025-10-08T08:00:00Z",
+      "nextRun": "2025-10-22T08:00:00Z",
+      "status": "configurado",
+      "owner": "Agente ADT"
+    }
+  ],
+  "agentsDetail": {
+    "integrador": {
+      "mission": "Garantir fluxo contínuo e seguro de dados entre todas as ferramentas do ecossistema Gavinho.",
+      "missionSummary": "Orquestra APIs de Archicad, D5 Render, Asana, Teams, OneDrive e automações WhatsApp assegurando consistência de dados.",
+      "metrics": [
+        { "label": "Jobs nas últimas 24h", "value": "38", "trend": "+12%" },
+        { "label": "Latência média", "value": "1.8s", "trend": "estável" },
+        { "label": "Falhas críticas", "value": "0", "trend": "ok" }
+      ],
+      "orchestrations": [
+        {
+          "title": "Sync Archicad → D5 Render",
+          "description": "Atualiza geometria, materiais e dispara renderização incremental.",
+          "status": "ativo",
+          "dependentSystems": ["Archicad", "D5 Render"]
+        },
+        {
+          "title": "Recolha WhatsApp → Briefing",
+          "description": "Recebe notas de voz/fotos da Diretora Criativa e estrutura briefing no Notion interno.",
+          "status": "beta",
+          "dependentSystems": ["WhatsApp", "Notion"]
+        },
+        {
+          "title": "Asana ↔ Módulo Projetos",
+          "description": "Sincroniza tarefas, responsáveis e datas mantendo hibridismo controlado.",
+          "status": "ativo",
+          "dependentSystems": ["Asana", "Módulo Projetos"]
+        }
+      ],
+      "automations": [
+        {
+          "name": "Webhook Teams → OneDrive",
+          "description": "Classifica fotos enviadas pela equipa e indexa por divisão e data.",
+          "cadence": "tempo real"
+        },
+        {
+          "name": "Verificação de esquema",
+          "description": "Valida estruturas JSON antes de escrever nas bases relacionais e vetoriais.",
+          "cadence": "antes de cada persistência"
+        },
+        {
+          "name": "Reconciliação nocturna",
+          "description": "Compara contagens de tarefas, POs e registos de obra entre sistemas.",
+          "cadence": "diário 02h"
+        }
+      ],
+      "guardrails": [
+        "Executa apenas integrações aprovadas pela Direção Técnica.",
+        "Valida esquema de dados e autenticação antes de cada chamada externa.",
+        "Em caso de erro crítico, desativa automação e notifica PMO imediatamente."
+      ],
+      "playbook": [
+        {
+          "step": "Monitorizar filas",
+          "description": "Acompanhar métricas a cada 15 minutos e ajustar capacidade."
+        },
+        {
+          "step": "Executar reconciliação",
+          "description": "Comparar logs e dados mestres diariamente, reportando desvios."
+        },
+        {
+          "step": "Escalar anomalias",
+          "description": "Acionar aviso no Teams e abrir ticket Linear quando detecta inconsistência."
+        }
+      ],
+      "escalation": [
+        { "label": "Fallback humano", "contact": "Miguel Duarte – miguel@gavinho.pt" },
+        { "label": "Suporte D5", "contact": "support@d5render.com" }
+      ]
+    },
+    "concierge": {
+      "mission": "Entregar uma experiência premium ao cliente com comunicação transparente e antecipação de necessidades.",
+      "missionSummary": "Combina portal membership, VR/AR e comunicações personalizadas para manter o cliente informado e encantado.",
+      "channels": [
+        {
+          "name": "Portal Membership",
+          "description": "Visão em tempo real de cronograma, moodboards e relatórios."
+        },
+        {
+          "name": "Concierge Chat",
+          "description": "Atendimento instantâneo para dúvidas e agendamento de visitas."
+        },
+        {
+          "name": "VR Sessions",
+          "description": "Experiências imersivas com D5 Render em dispositivos VR."
+        }
+      ],
+      "automations": [
+        {
+          "name": "Resumo semanal",
+          "description": "Envia relatório curado com highlights, riscos e próximos passos.",
+          "cadence": "semanal sexta-feira"
+        },
+        {
+          "name": "Alertas de marcos",
+          "description": "Notifica cliente 48h antes de cada marco crítico da obra.",
+          "cadence": "tempo real"
+        },
+        {
+          "name": "Follow-up pós visita",
+          "description": "Gera questionário premium após sessões presenciais ou VR.",
+          "cadence": "imediato"
+        }
+      ],
+      "serviceMatrix": [
+        {
+          "tier": "Direção",
+          "responseTime": "< 15 min",
+          "deliverables": ["Relatórios executivos", "Resumo financeiro", "Alertas críticos"]
+        },
+        {
+          "tier": "Cliente Primário",
+          "responseTime": "< 30 min",
+          "deliverables": ["Portal em tempo real", "VR on demand", "Agenda personalizada"]
+        },
+        {
+          "tier": "Família & Stakeholders",
+          "responseTime": "< 2 h",
+          "deliverables": ["Highlights semanais", "Acesso controlado", "FAQs dedicadas"]
+        }
+      ],
+      "sentiment": { "label": "NPS projetado", "score": 9.6, "trend": "+0.2" },
+      "knowledgeBase": [
+        "Contratos e anexos de projeto",
+        "Memórias descritivas aprovadas",
+        "Histórico de decisões de design",
+        "Políticas de manutenção e pós-obra"
+      ],
+      "guardrails": [
+        "Respeita controlo de acesso baseado em função (RBAC).",
+        "Nunca revela informação de fornecedores sem autorização.",
+        "Confirma disponibilidade de equipa antes de agendar visitas."
+      ],
+      "handover": [
+        {
+          "scenario": "Questão técnica complexa",
+          "procedure": "Redirecionar para Agente ADT com contexto estruturado."
+        },
+        {
+          "scenario": "Pedido de alteração",
+          "procedure": "Abrir ticket no módulo projetos e notificar PMO."
+        },
+        {
+          "scenario": "Escalada de satisfa��ão",
+          "procedure": "Notificar direção e preparar reunião presencial."
+        }
+      ],
+      "metrics": [
+        { "label": "Tempo médio de resposta", "value": "11 min", "trend": "-4 min" },
+        { "label": "Reuniões agendadas", "value": "6/semana", "trend": "+1" },
+        { "label": "Documentos partilhados", "value": "24/mês", "trend": "estável" }
+      ]
+    }
+  },
+  "settings": {
+    "roles": [
+      {
+        "name": "Admin",
+        "description": "Configuração completa da plataforma e gestão de acessos.",
+        "permissions": [
+          "Gerir utilizadores",
+          "Configurar integrações",
+          "Aprovar relatórios",
+          "Definir branding"
+        ]
+      },
+      {
+        "name": "Direção Técnica",
+        "description": "Valida conformidade, aprova alterações e coordena agentes técnicos.",
+        "permissions": [
+          "Revisar documentação",
+          "Gerir legislação local",
+          "Autorizar automações técnicas"
+        ]
+      },
+      {
+        "name": "Gestor de Projeto",
+        "description": "Coordena cronograma, procurement e comunicação com cliente.",
+        "permissions": [
+          "Editar cronogramas",
+          "Gerir POs",
+          "Gerar relatórios",
+          "Acionar concierge"
+        ]
+      },
+      {
+        "name": "Concierge",
+        "description": "Atendimento premium ao cliente e gestão de portal.",
+        "permissions": [
+          "Gerir portal cliente",
+          "Enviar comunicações",
+          "Agendar sessões VR"
+        ]
+      }
+    ],
+    "security": [
+      {
+        "name": "Autenticação multifator",
+        "enabled": true,
+        "description": "Aplicada a todos os perfis administradores e direção."
+      },
+      {
+        "name": "Assinatura digital de POs",
+        "enabled": true,
+        "description": "Requer dupla validação (Gestor + Direção Técnica)."
+      },
+      {
+        "name": "IA validando licenciamento",
+        "enabled": true,
+        "description": "Agente ADT garante conformidade com base legal carregada localmente."
+      },
+      {
+        "name": "Audit trail imutável",
+        "enabled": true,
+        "description": "Eventos críticos replicados em armazenamento WORM."
+      }
+    ],
+    "audit": [
+      {
+        "timestamp": "2025-10-11T10:21:00Z",
+        "actor": "Agente Integrador",
+        "event": "Sincronizou dados do Asana",
+        "severity": "info"
+      },
+      {
+        "timestamp": "2025-10-10T18:05:00Z",
+        "actor": "Agente de Obra",
+        "event": "Gerou relatório diário",
+        "severity": "info"
+      },
+      {
+        "timestamp": "2025-10-09T14:12:00Z",
+        "actor": "Direção Técnica",
+        "event": "Aprovou atualização de legislação RGIE",
+        "severity": "warning"
+      }
+    ],
+    "branding": {
+      "logo": "https://storage.builder.io/api/v1/image/assets/TEMP/logo-gavinho.png",
+      "palette": [
+        { "name": "Brand Gold", "hex": "#C9A227" },
+        { "name": "Carbon", "hex": "#1E1E24" },
+        { "name": "Ivory", "hex": "#F5F4F1" }
+      ],
+      "typography": [
+        { "usage": "Primária", "value": "Inter" },
+        { "usage": "Secundária", "value": "Playfair Display" }
+      ],
+      "tone": "Elegância contemporânea com rigor técnico.",
+      "assets": [
+        {
+          "label": "Template PowerPoint",
+          "url": "https://storage.builder.io/api/v1/file/assets/TEMP/template-pt.pptx"
+        },
+        {
+          "label": "Manual de marca",
+          "url": "https://storage.builder.io/api/v1/file/assets/TEMP/brand-book.pdf"
+        }
+      ],
+      "notifications": [
+        {
+          "channel": "Email",
+          "enabled": true,
+          "template": "Resumo semanal premium"
+        },
+        {
+          "channel": "WhatsApp",
+          "enabled": false,
+          "template": "Alertas críticos"
+        },
+        {
+          "channel": "Portal Cliente",
+          "enabled": true,
+          "template": "Atualizações em tempo real"
+        }
+      ]
+    },
+    "dataGovernance": {
+      "policy": "Dados residem em servidores UE com encriptação AES-256.",
+      "retention": "Documentos de obra guardados por 15 anos.",
+      "backups": "Snapshots a cada 6h replicados em região secundária.",
+      "residency": "Região primária: Portugal (Azure West Europe)."
+    }
+  }
 }
