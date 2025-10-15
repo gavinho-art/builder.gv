@@ -371,7 +371,7 @@
   },
   "predictive": [
     {
-      "label": "Risco de atraso – iluminação",
+      "label": "Risco de atraso – ilumina��ão",
       "risk": "médio",
       "confidence": 0.76,
       "impact": "Pode atrasar instalação elétrica em 6 dias e impactar acabamentos.",
@@ -678,7 +678,7 @@
           "procedure": "Abrir ticket no módulo projetos e notificar PMO."
         },
         {
-          "scenario": "Escalada de satisfa��ão",
+          "scenario": "Escalada de satisfação��ão",
           "procedure": "Notificar direção e preparar reunião presencial."
         }
       ],
