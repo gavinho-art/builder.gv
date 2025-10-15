@@ -1,0 +1,321 @@
+{
+  "overview": {
+    "summary": "Ecossistema digital proprietário integrando Design, Procurement, Obra e Experiência do Cliente — monitorizado por agentes de IA especializados.",
+    "objectives": [
+      {
+        "id": "eficiencia",
+        "title": "Eficiência",
+        "summary": "Automatizar tarefas e reduzir erros",
+        "details": "Workflows inteligentes, templates e geração automática de documentos/POs, com monitorização de lead times.",
+        "icon": "wallet"
+      },
+      {
+        "id": "conformidade",
+        "title": "Conformidade",
+        "summary": "Licenciamento e normas assegurados",
+        "details": "Agente ADT valida RJUE, RGEU, RGIE e acessibilidades usando base legal local sem consultas externas.",
+        "icon": "check"
+      },
+      {
+        "id": "experiencia",
+        "title": "Experiência Premium",
+        "summary": "Portal exclusivo e comunicação clara",
+        "details": "Portal membership com VR/AR, concierge digital e relatórios semanais acessíveis.",
+        "icon": "users"
+      },
+      {
+        "id": "centralizacao",
+        "title": "Centralização",
+        "summary": "Dados unificados em tempo real",
+        "details": "Integrações com Archicad, Asana, Teams e D5 garantindo sincronização entre módulos.",
+        "icon": "database"
+      }
+    ],
+    "kpis": {
+      "integracao": 72,
+      "agentesAtivos": 6,
+      "digitalizacao": 58
+    }
+  },
+  "procurement": {
+    "pos": [
+      {
+        "id": "PO-1042",
+        "fornecedor": "Artefacto",
+        "item": "Sofá Milano",
+        "qt": 3,
+        "status": "Encomendado",
+        "lead": 21
+      },
+      {
+        "id": "PO-1043",
+        "fornecedor": "Molteni&C",
+        "item": "Mesa Walnut",
+        "qt": 1,
+        "status": "Pendente",
+        "lead": 35
+      },
+      {
+        "id": "PO-1044",
+        "fornecedor": "Flos",
+        "item": "Candeeiro IC",
+        "qt": 8,
+        "status": "Atraso",
+        "lead": 52
+      },
+      {
+        "id": "PO-1045",
+        "fornecedor": "Roca",
+        "item": "Torneira Latão",
+        "qt": 12,
+        "status": "Recebido",
+        "lead": 0
+      }
+    ],
+    "tracking": [
+      { "id": "PO-1042", "etapa": "Pedido", "dia": "D-30" },
+      { "id": "PO-1042", "etapa": "Produção", "dia": "D-20" },
+      { "id": "PO-1042", "etapa": "Transporte", "dia": "D-7" },
+      { "id": "PO-1042", "etapa": "Entrega", "dia": "D0" }
+    ],
+    "suppliers": [
+      {
+        "nome": "Artefacto",
+        "rating": 5,
+        "certificacoes": ["ISO 9001"],
+        "historico": "12 POs / 0 atrasos"
+      },
+      {
+        "nome": "Molteni&C",
+        "rating": 4,
+        "certificacoes": ["ISO 14001"],
+        "historico": "8 POs / 1 atraso"
+      },
+      {
+        "nome": "Flos",
+        "rating": 4,
+        "certificacoes": ["CE"],
+        "historico": "15 POs / 0 atrasos"
+      }
+    ]
+  },
+  "budget": {
+    "cashflow": [
+      { "name": "Jan", "value": 120000 },
+      { "name": "Fev", "value": 135000 },
+      { "name": "Mar", "value": 125000 },
+      { "name": "Abr", "value": 160000 },
+      { "name": "Mai", "value": 172000 },
+      { "name": "Jun", "value": 190000 }
+    ],
+    "quarters": [
+      { "name": "Q1", "orc": 200000, "real": 185000 },
+      { "name": "Q2", "orc": 240000, "real": 255000 },
+      { "name": "Q3", "orc": 220000, "real": 210000 },
+      { "name": "Q4", "orc": 260000, "real": 270000 }
+    ]
+  },
+  "ffe": {
+    "items": [
+      {
+        "id": "1",
+        "name": "Sofá Milano",
+        "type": "Mobiliário",
+        "fornecedor": "Artefacto",
+        "price": 4800,
+        "available": true
+      },
+      {
+        "id": "2",
+        "name": "Mesa Walnut",
+        "type": "Mobiliário",
+        "fornecedor": "Molteni&C",
+        "price": 7200,
+        "available": false
+      },
+      {
+        "id": "3",
+        "name": "Candeeiro IC",
+        "type": "Iluminação",
+        "fornecedor": "Flos",
+        "price": 590,
+        "available": true
+      },
+      {
+        "id": "4",
+        "name": "Torneira Latão",
+        "type": "Sanitários",
+        "fornecedor": "Roca",
+        "price": 210,
+        "available": true
+      }
+    ]
+  },
+  "moodboards": [
+    { "id": "m1", "name": "Sala Minimal", "items": 12 },
+    { "id": "m2", "name": "Suite Luxo", "items": 9 },
+    { "id": "m3", "name": "Cozinha Warm", "items": 15 }
+  ],
+  "works": {
+    "gantt": [
+      { "name": "Demolição", "start": 0, "end": 15 },
+      { "name": "Estruturas", "start": 15, "end": 45 },
+      { "name": "Instalações", "start": 30, "end": 70 },
+      { "name": "Acabamentos", "start": 60, "end": 90 },
+      { "name": "Mobília", "start": 85, "end": 100 }
+    ],
+    "snagging": [
+      {
+        "id": "S-01",
+        "desc": "Pintura parede fissurada",
+        "prioridade": "Alta",
+        "prazo": "D+7"
+      },
+      {
+        "id": "S-02",
+        "desc": "Porta desalinhada",
+        "prioridade": "Média",
+        "prazo": "D+10"
+      },
+      {
+        "id": "S-03",
+        "desc": "Tomada sem energia",
+        "prioridade": "Alta",
+        "prazo": "D+3"
+      }
+    ]
+  },
+  "client": {
+    "sections": [
+      { "title": "Cronograma", "description": "Resumo do Gantt e marcos." },
+      { "title": "Moodboards", "description": "Últimas propostas visuais." },
+      { "title": "Relatórios", "description": "Progresso semanal/mensal." },
+      {
+        "title": "Atas de Reuniões",
+        "description": "Síntese de reuniões e ações."
+      },
+      { "title": "Explorar Espaço (VR/AR)", "description": "Imersão com D5." }
+    ]
+  },
+  "concierge": {
+    "messages": [
+      { "role": "assistant", "text": "Olá! Posso ajudar com o seu projeto." },
+      { "role": "user", "text": "Quais são os próximos marcos?" },
+      {
+        "role": "assistant",
+        "text": "Entrega de mobiliário no dia 20 e revisão técnica dia 22."
+      }
+    ]
+  },
+  "communications": {
+    "scheduled": [
+      { "title": "Relatório semanal – Projeto Cascais", "date": "2025-10-12" }
+    ],
+    "recent": [
+      { "title": "Notificação: atraso fornecedor Flos", "date": "2025-10-10" },
+      { "title": "Resumo reunião de Kickoff", "date": "2025-10-08" }
+    ]
+  },
+  "predictive": [
+    {
+      "label": "Risco de atraso – iluminação",
+      "risk": "médio",
+      "confidence": 0.76
+    },
+    { "label": "Overrun – carpintaria", "risk": "alto", "confidence": 0.64 }
+  ],
+  "meetings": {
+    "actions": [
+      {
+        "task": "Enviar proposta revisada ao cliente",
+        "owner": "Inês",
+        "due": "2025-10-14"
+      },
+      {
+        "task": "Confirmar lead time com Flos",
+        "owner": "Pedro",
+        "due": "2025-10-12"
+      }
+    ]
+  },
+  "asana": {
+    "status": "Sincronizado",
+    "last_sync": "2025-10-11 09:32",
+    "projects": 4,
+    "tasks_synced": 128
+  },
+  "integrations": [
+    { "name": "Asana", "connected": true },
+    { "name": "Archicad", "connected": false },
+    { "name": "D5 Render", "connected": true },
+    { "name": "Microsoft Teams", "connected": true }
+  ],
+  "render": {
+    "project": "Casa Cascais 2025",
+    "status": "Renderização completa",
+    "updated_at": "2025-10-10",
+    "view_modes": ["VR", "4K", "16K"],
+    "synced_with": "Archicad"
+  },
+  "tasks": [
+    {
+      "title": "Render D5 – Suite Master",
+      "assignee": "Inês Gavinho",
+      "due": "2025-10-20",
+      "priority": "alta",
+      "status": "Em Progresso"
+    },
+    {
+      "title": "Revisão Projeto Técnico",
+      "assignee": "Miguel Duarte",
+      "due": "2025-10-15",
+      "priority": "média",
+      "status": "Backlog"
+    },
+    {
+      "title": "Orçamento Mobiliário",
+      "assignee": "Pedro Silva",
+      "due": "2025-10-18",
+      "priority": "baixa",
+      "status": "Concluído"
+    }
+  ],
+  "agents": [
+    {
+      "name": "ADT",
+      "role": "Conformidade técnica e licenciamento",
+      "status": "ativo",
+      "last_action": "Validou projeto 124"
+    },
+    {
+      "name": "Procurement",
+      "role": "Gestão de fornecedores e compras",
+      "status": "em operação",
+      "last_action": "Analisou 3 propostas"
+    },
+    {
+      "name": "Obra",
+      "role": "Relatórios de progresso e reprogramações",
+      "status": "ativo",
+      "last_action": "Gerou relatório diário"
+    },
+    {
+      "name": "Concierge",
+      "role": "Atendimento ao cliente e agendamentos",
+      "status": "ocioso",
+      "last_action": "Sem novas requisições"
+    },
+    {
+      "name": "Integrador",
+      "role": "Sincronização de dados e APIs",
+      "status": "ativo",
+      "last_action": "Atualizou dados do Asana"
+    },
+    {
+      "name": "Criativo & Editorial",
+      "role": "Briefings e consistência visual",
+      "status": "em operação",
+      "last_action": "Gerou novo moodboard"
+    }
+  ]
+}
